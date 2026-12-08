@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "linspectacles-manpage-explorer",
+  "name": "Manpage Explorer",
+  "version": "0.1.9",
+  "author": "brunonlinespace",
+  "editor": "brunonlinespace",
+  "publisher": "brunonlinespace",
+  "organization_id": "linspectacles",
+  "organization_url": "https://github.com/linspectacles/",
+  "repository": "https://github.com/linspectacles/manpage-explorer",
+  "order": 310,
+  "entrypoint": "manpage_explorer/applet.py",
+  "factory": "create_applet",
+  "standalone": "standalone.py",
+  "description": "Discover, search and read locally installed Linux manual pages, offline.",
+  "platforms": [
+    "linux"
+  ],
+  "read_only": true
+}
