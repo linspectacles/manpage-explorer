@@ -4,7 +4,7 @@
 
 Manpage Explorer is a read-only browser for locally installed Linux manual pages, combining a searchable manual inventory with native manual rendering, full-text search and local cross-reference navigation.
 
-Current release: **0.1.9**
+Current release: **0.2.0**
 
 Repository: <https://github.com/linspectacles/manpage-explorer>
 
@@ -123,10 +123,7 @@ linspectacles_manpage_explorer/
     ├── icon.png
     ├── library_engine.py
     ├── reader.py
-    ├── search_engine.py
-    └── qa/
-        ├── test_backend.py
-        └── test_export_safety.py
+    └── search_engine.py
 ```
 
 `applet.json` defines the applet's LinSpectacles identity and integration metadata. `standalone.py` provides direct standalone launching, while the applet entrypoint allows the same manual browser to run inside LinSpectacles Hub.

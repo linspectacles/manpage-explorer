@@ -16,7 +16,7 @@ from . import search_engine as engine
 from .library_engine import LibraryError, Stopped
 APPLET_ID='linspectacles-manpage-explorer'
 APPLET_NAME='Manpage Explorer'
-APPLET_VERSION='0.1.9'
+APPLET_VERSION='0.2.0'
 APPLET_AUTHOR='brunonlinespace'
 SECTIONS={'1':'User Commands','2':'System Calls','3':'Library Functions','4':'Special Files and Devices','5':'File Formats and Configuration','6':'Games','7':'Miscellaneous','8':'System Administration','9':'Kernel Routines'}
 _workers=set()
